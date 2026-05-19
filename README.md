@@ -1,16 +1,38 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Citra</h1>
 
-<!--
-**citra-rahman/citra-rahman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">
+Shopify Developer • NextJS Developer • Ruby On Rails Developer • E-commerce Engineer
+</h3>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+
+- 🔭 Building Shopify Apps
+- 🌱 Build AI for E-commerce
+- 💼 Freelance Shopify Developer
+- ⚡ Focused on CRO & Performance
+
+---
+
+### 🛠 Tech Stack
+
+![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Rails](https://img.shields.io/badge/rails-%23CC0000.svg?style=for-the-badge&logo=ruby-on-rails&logoColor=white)
+
+---
+
+### 📈 GitHub Stats
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=citra-rahman)](https://git.io/streak-stats)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=citra-rahman&layout=compact)
+
+---
+
+### 🌐 Connect
+
+[LinkedIn]([https://linkedin.com/in/citra-puspita-rahman](https://www.linkedin.com/in/citra-puspita-rahman/))
+[Portfolio]([https://citra-rahman.github.io](https://citra-rahman.github.io/))
